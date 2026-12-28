@@ -1,0 +1,17 @@
+{
+ "name": "wsod_melm",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "mAP50 not above objectness alone",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.0001,
+ "chance": 0.0002,
+ "first10_loss": 1.11887,
+ "last10_loss": 0.33397,
+ "gpu_h": 0.029,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 17:22",
+ "notes": "MELM (Wan et al. 2018) reduced: WSDDN + minimum-entropy term (0.1 x entropy of the per-class proposal distribution for present classes) + 3 OICR refinement streams. Workshop: no clique partition; CorLoc (val, present classes) 0.001; 5011 train frames with image-level labels, 6000 steps; seed 777"
+}
